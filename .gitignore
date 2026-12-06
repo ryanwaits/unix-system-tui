@@ -1,0 +1,8 @@
+ref/clip/
+ref/frames/ui/
+node_modules/
+shots/
+shots-*/
+# Film stills: reference only, never committed
+ref/frames/
+ref/sheets/

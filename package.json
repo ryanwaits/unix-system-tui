@@ -1,0 +1,29 @@
+{
+  "name": "unix-system-tui",
+  "description": "fsn, the 3D file browser from Jurassic Park, in your terminal. Built with tui.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "bun@1.4.3",
+  "engines": {
+    "bun": ">=1.2"
+  },
+  "bin": {
+    "fsn": "src/main.ts"
+  },
+  "scripts": {
+    "start": "bun src/main.ts",
+    "check": "tsc -p . && biome check",
+    "typecheck": "tsc -p .",
+    "shots": "bun scripts/readme-shots.ts",
+    "demo": "bun scripts/demo.ts"
+  },
+  "dependencies": {
+    "tui": "0.2.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
